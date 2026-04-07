@@ -27,6 +27,12 @@ This script removes execute permissions from the `chrome_crashpad_handler` binar
 
 ## Quick Start
 
+### One-Liner (Recommended)
+
+```bash
+bash <(curl -sSL https://raw.githubusercontent.com/KaliforniaGator/UGreenFix/main/fix-ugreen.sh)
+```
+
 ### Option 1: Download and Run
 
 ```bash
